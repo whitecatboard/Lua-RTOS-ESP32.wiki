@@ -69,13 +69,13 @@ To mount a file system use the Lua _fs.mount(target, file system)_ function:
   fs.mount("sd", "fat")
   ```
 
-To unmount a file system use the Lua _fs.unmount(target)_ function:
+To unmount a file system use the Lua _fs.umount(target)_ function:
 
   * target: is the mount point.
 
   ```lua
   -- Unmount a SD card mounted on /sd
-  fs.unmount("/sd")
+  fs.umount("/sd")
   ```
 
 ## Path resolution
