@@ -1,4 +1,4 @@
-The Whitecat ESP32 Whitecat ESP32N2 DEVKIT integrates an ESP32 MCU and a LoRaWAN transceiver in one board. The DEVKIT is an ideal platform for deploy real IOT use cases, in both outdoor and indoor environments, and it's compatible with Lua RTOS, The Whitecat IDE, and any esp-idf based solution.
+The Whitecat ESP32 DEVKIT integrates an ESP32 MCU and a LoRaWAN transceiver in one board. The DEVKIT is an ideal platform for deploy real IOT use cases, in both outdoor and indoor environments, and it's compatible with Lua RTOS, The Whitecat IDE, and any esp-idf based solution.
 
 ![](http://git.whitecatboard.org/whitecatn2.png)
 
@@ -13,7 +13,9 @@ The Whitecat ESP32 Whitecat ESP32N2 DEVKIT integrates an ESP32 MCU and a LoRaWAN
 * Integrated dual-mode Bluetooth (classic and BLE)
 * 3.3 to 5.5V operating range through input voltage regulator
 * Second voltage regulator for power on / power off sensors through a dedicated GPIO
+* Battery charger with system load sharing and battery polarity protection
 * 18650 Li-Ion battery socket
-* 18650 battery charger
+* Integrated buck-boost 3.3V
 * USB-C connector, able to charge the battery, and program / debug the board
+* 4 additional ADC ports
 * MicroSD card socket
