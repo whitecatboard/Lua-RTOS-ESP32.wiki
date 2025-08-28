@@ -2,16 +2,7 @@ The Whitecat ESP32 N1 integrates an ESP32 MCU and a LoRa WAN transceiver in one 
 
 ![](http://git.whitecatboard.org/whitecatn1.png)
 
-**How to order:**
-
-Contact to our sales department, sending an email to admin@whitecatboard.org to request a quote.
-
-| Reference              | Comments                 | List Price*           |
-|------------------------|--------------------------|-----------------------|
-| Whitecat ESP32 N1 LORA | With LoRa transceiver    | 40,00 EUR             | 
-| Whitecat ESP32 N1      | Without LoRa transceiver | 30,00 EUR             |
-
-(*) Taxes and shipping costs not included.
+**THIS BOARD IS DISCONTINUED**
 
 **Features:**
 * Dual-core Tensilica LX6 microprocessor
