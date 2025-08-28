@@ -10,7 +10,7 @@ Basics:
 
 Boards:
 
-* [Whitecat ESP32 N2 DEVKIT](./Whitecat-ESP32N2-DEVKIT)
+* [Whitecat ESP32 N2 DEVKIT](./Whitecat-ESP32-N2-DEVKIT)
 * [Whitecat ESP32 LORA GATEWAY](./Whitecat-ESP32-LORA-GATEWAY)
 * [How to add a new board?](./How-to-add-a-new-board)
 
