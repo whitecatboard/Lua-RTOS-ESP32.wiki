@@ -1,6 +1,8 @@
 This board integrates powerful processing, multiple wireless communication interfaces, and flexible power management in a compact design, making it ideal for IoT applications, remote sensing, and edge computing.
 
-Powered by a dual-core Tensilica LX6 microprocessor running up to 240 MHz, it provides 520 KB SRAM and 4 MB Flash memory for reliable performance. With integrated LoRaWAN, Wi-Fi, Bluetooth, and USB connectivity, as well as support for 18650 Li-Ion batteries and SD storage, the board offers a versatile platform for both prototyping and deployment. It's compatible with Lua RTOS, The Whitecat IDE, and any esp-idf based solution.
+Powered by a dual-core Tensilica LX6 microprocessor running up to 240 MHz, it provides 520 KB SRAM and 4 MB Flash memory for reliable performance. With integrated LoRaWAN, Wi-Fi, Bluetooth, and USB connectivity, as well as support for 18650 Li-Ion batteries and SD storage, the board offers a versatile platform for both prototyping and deployment.
+
+It's compatible with Lua RTOS, The Whitecat IDE, and any esp-idf based solution.
 
 ![](http://git.whitecatboard.org/whitecatn2.png)
 
